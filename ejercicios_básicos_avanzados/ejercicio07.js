@@ -1,0 +1,10 @@
+function greaterNumber(numberOne, numberTwo) {
+  if (numberOne > numberTwo) {
+    console.log(numberOne);
+  } else {
+    console.log(numberTwo);
+  }
+}
+
+greaterNumber(10, 2);
+greaterNumber(5, 5);
